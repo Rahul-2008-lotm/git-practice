@@ -1,3 +1,4 @@
 hello git
 third lines
 feature work
+master says hello
