@@ -5,3 +5,5 @@ master says hello
 feature says hi
 temp branch line
 unstaged change
+
+remote edit test
